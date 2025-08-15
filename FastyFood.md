@@ -19,7 +19,7 @@ Con FastyFood, cada recomendación es precisa y personalizada, optimizando la ex
 
 ## Requerimientos funcionales
 
-|ID||Requerimientos|
+|ID|Requerimientos|
 |-|-|
 |01| Permitir comunicación entre el cliente y los establecimientos de comida en tiempo real |
 |02| La app debe debe realizar un análisis de peticiones del cliente para definir sus gustos |
