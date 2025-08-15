@@ -18,3 +18,6 @@ Con FastyFood, cada recomendación es personalizada y diseñada para maximizar l
 
 
 # Especificaciones técnicas
+
+## Requerimientos funcionales
+
