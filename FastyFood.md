@@ -26,5 +26,19 @@ Con FastyFood, cada recomendación es personalizada y diseñada para maximizar l
 |01| Permitir comunicación entre el cliente y los establecimientos de comida en tiempo real |
 |02| La app debe debe realizar un análisis de peticiones del cliente para definir sus gustos |
 |01| La app debe permitir a los establecimientos comerciales ingresar su catalogo de comida |
-|01| La app debe debe permitir a los establecimientos subir sus tend |
 |01| La app debe debe permitir visualizar a los clientes el catalogo y tendencias de los establecimientos  | 
+|01| La app debe debe permitir recomendar los establecimientos con mejor tiempo de entrega  | 
+
+
+- Gustos
+- Distancias
+- Precios
+- Reseñas
+Posible(Precio calidad)
+
+
+
+
+##Historias de usuarios
+
+
