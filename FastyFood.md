@@ -15,3 +15,6 @@ FastyFood es una aplicación de delivery que integra un sistema avanzado de reco
 - Recomendaciones contextuales basadas en la hora del día, el clima y el día de la semana.  
 
 Con FastyFood, cada recomendación es personalizada y diseñada para maximizar la satisfacción del usuario, optimizando tiempo, sabor, calidad y costo.
+
+
+# prueba
