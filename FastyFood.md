@@ -25,7 +25,9 @@ Con FastyFood, cada recomendación es precisa y personalizada, optimizando la ex
 |02| La app debe debe realizar un análisis de peticiones del cliente para definir sus gustos |
 |01| La app debe permitir a los establecimientos comerciales ingresar su catalogo de comida |
 |01| La app debe debe permitir visualizar a los clientes el catalogo y tendencias de los establecimientos  | 
-|01| La app debe debe permitir recomendar los establecimientos con mejor tiempo de entrega  | 
+|01| La app debe debe permitir recomendar los establecimientos con mejor tiempo de entrega  |
+|01| El repartidor debe permitir aceptar y entregar pedidos  |
+  
 
 
 - Gustos
