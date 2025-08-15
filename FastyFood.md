@@ -22,7 +22,6 @@ Con FastyFood, cada recomendación es precisa y personalizada, optimizando la ex
 
 | ID | Requerimiento |
 |----|---------------|
-
 | 01 | La app debe realizar un análisis de peticiones y compras del cliente para identificar sus gustos y preferencias. |
 | 02 | La app debe permitir a los establecimientos comerciales ingresar y gestionar su catálogo de comida. |
 | 03 | La app debe permitir a los clientes visualizar el catálogo y tendencias de los establecimientos. |
