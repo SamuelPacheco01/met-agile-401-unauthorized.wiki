@@ -13,4 +13,5 @@ El correo electrónico debe ser validado con formato correcto.
 Al finalizar el registro, el independiente aparece en el listado general con su tarjeta.
 
 Cada tarjeta muestra ícono del servicio, nombre del servicio, foto y nombre del independiente.
+
 ----------------------------------------------------------------------------------------------------------------------------------------------
