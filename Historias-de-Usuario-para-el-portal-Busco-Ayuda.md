@@ -15,3 +15,17 @@ Al finalizar el registro, el independiente aparece en el listado general con su 
 Cada tarjeta muestra ícono del servicio, nombre del servicio, foto y nombre del independiente.
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
+
+HU-02: Consulta del listado de independientes
+
+Como usuario interesado en contratar un servicio,
+quiero consultar un listado de independientes en formato de galería,
+para identificar de forma rápida qué opciones están disponibles.
+
+Criterios de Aceptación:
+
+El listado se presenta en forma de galería con tarjetas.
+
+Cada tarjeta muestra: servicio (con ícono), foto y nombre del independiente.
+
+El listado debe estar visible al ingresar al portal.
